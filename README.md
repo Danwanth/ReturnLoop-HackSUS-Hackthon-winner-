@@ -138,6 +138,4 @@ Winner – HackSUS Hackathon
 
 ---
 
-# 🔗 Repository
 
-[ReturnLoop GitHub Repository](https://github.com/Danwanth/ReturnLoop-HackSUS-Hackthon-winner-?utm_source=chatgpt.com)
